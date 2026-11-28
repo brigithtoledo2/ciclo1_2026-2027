@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class Hola {
@@ -6,8 +7,9 @@ public class Hola {
         int option = 0;
         Scanner sc = new Scanner(System.in);
         //leer es scanner
-       
+
         //Menu 
+        while(true){
         System.out.println("Bienvenido a la calculadora \n Menu");
         System.out.println("Opcion 1: Suma");
         System.out.println("Opcion 2: Resta");
@@ -41,9 +43,12 @@ public class Hola {
             default:
             System.out.println("Opcion no valida");
         }
-        sc.close();
-
+        System.out.println("Si desea salir presione s");
+        if(sc.next().equalsIgnoreCase("s")){
+            break;
+        }
+        } 
+        sc.close();   
     }
-/*clase con mayuscula la primera"capitalizado", ojbeto con minuscula todo */
-
+    /*clase con mayuscula la primera"capitalizado", ojbeto con minuscula todo */
 }
