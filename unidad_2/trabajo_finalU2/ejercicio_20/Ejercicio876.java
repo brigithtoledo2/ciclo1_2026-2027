@@ -179,9 +179,10 @@ public class Ejercicio876 {
                         System.out.println("Uso del presupuesto: " + uso_grupo);
 
                         if (uso_grupo <= USO_META) {
-                            System.out.println("Categoría: Dentro del presupuesto. ");
                             if (uso_grupo <= USO_BAJO) {
-                                System.out.println("Categoría: Con ahorro. ");
+                                System.out.println("Categoría: Dentro del presupuesto, con ahorro. ");
+                            } else {
+                                System.out.println("Categoría: Dentro del presupuesto. ");
                             }
                         } else {
                             System.out.println("Categoría: Presupuesto excedido. ");
