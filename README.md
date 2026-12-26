@@ -11,12 +11,12 @@ El repositorio esta distribuido por unidades:
 
 Cada una de estas carpetas contiene subcarpetas en las cuales se pueden encontrar las prácticas, APE, trabajos finales y ensayos correspondientes a cada unidad.
 
+
 Ejecución de los trabajos:
 
 Para desarrollar y ejecutar las actividades de cada unidad utilice la aplicación Visual Studio Code.
 
 - Lenguaje C:
-
 Para ejecutar los trabajos realizados en C utilicé el compilador gcc, siguiendo estos pasos:
 
 1. Abrir y entrar a la carpeta en VSC donde se encuentra el archivo .c .
@@ -26,7 +26,6 @@ Para ejecutar los trabajos realizados en C utilicé el compilador gcc, siguiendo
 5. Visualizar los resultados de la ejecución.
 
 - Lenguaje Java:
-
 Para ejecutar los trabajos realizados en Java utilicé la opción Run(Ejecutar), siguiendo estos pasos:
 
 1. Abrir el archivo .java en VSC.
@@ -34,8 +33,8 @@ Para ejecutar los trabajos realizados en Java utilicé la opción Run(Ejecutar),
 3. Seleccionar la opción Run que aparece en parte superior del editor, tiene forma de un triángulo hacia la derecha.
 4. Visualizar los resultados de la ejecución.
 
-Comandos utilizados:
 
+Comandos utilizados:
 Para gestionar y actualizar las actividades del repositorio utilice los siguientes comandos:
 
 1. git clone --> permite clonar el repositorio desde Git (se uso para obtener por primera vez una copia del portafolio)
