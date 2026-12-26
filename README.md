@@ -13,6 +13,7 @@ El repositorio esta distribuido por unidades:
 Cada una de estas carpetas contiene subcarpetas en las cuales se pueden encontrar las prácticas, APE, trabajos finales y ensayos correspondientes a cada unidad.
 
 
+
 Ejecución de los trabajos:
 
 Para desarrollar y ejecutar las actividades de cada unidad utilice la aplicación Visual Studio Code.
@@ -35,6 +36,7 @@ Para ejecutar los trabajos realizados en Java utilicé la opción Run(Ejecutar),
 2. Verificar que el código este correctamente escrito para que no se produzca un error y evite poder ejecutar.
 3. Seleccionar la opción Run que aparece en parte superior del editor, tiene forma de un triángulo hacia la derecha.
 4. Visualizar los resultados de la ejecución.
+
 
 
 Comandos utilizados:
