@@ -1,7 +1,6 @@
 # ciclo1_2026-2027
 
 Estudiante: Brigith Toledo
-
 Ciclo: 1A
 
 Este repositorio corresponde al portafolio de la asignatura de Teoría de la Programación. En el están organizadas todas las actividades desarrolladas durante el primer ciclo de la Carrera de Computación. 
@@ -16,7 +15,7 @@ Ejecución de los trabajos:
 
 Para desarrollar y ejecutar las actividades de cada unidad utilice la aplicación Visual Studio Code.
 
-- Lenguaje C: 
+- Lenguaje C:
 
 Para ejecutar los trabajos realizados en C utilicé el compilador gcc, siguiendo estos pasos:
 
